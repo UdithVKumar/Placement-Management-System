@@ -2,3 +2,5 @@ Student ID: S102
 Name: Walter White
 CGPA: 9.2
 Eligibility Status: Shortlisted for Final Round
+
+Profile Validation: Verified academic records.
