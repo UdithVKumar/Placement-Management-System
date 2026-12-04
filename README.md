@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-# College Placement Management System - Student Module
-=======
-# College Placement Management System - Company Portal
->>>>>>> feature/company-jobs
+# College Placement Management System - Student & Company Portal
+
+Remote Update: Placement Cell Contact - placement@college.edu
