@@ -1,0 +1,4 @@
+Student ID: S101
+Name: Walter White
+CGPA: 8.4
+Eligibility Status: Eligible
