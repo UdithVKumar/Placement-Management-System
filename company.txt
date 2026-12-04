@@ -4,3 +4,4 @@ Role: Chemical Research Analyst
 
 Package: 10 LPA
 Location: Bengaluru
+Bond: None
