@@ -1,3 +1,1 @@
-# College Placement Management System - Student & Company Portal
-
-Remote Update: Placement Cell Contact - placement@college.edu
+Local Update: Placement Cell Helpdesk - +91-80-23456789
