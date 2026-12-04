@@ -1,4 +1,4 @@
 Student ID: S101
 Name: Walter White
 CGPA: 8.4
-Eligibility Status: Eligible
+Eligibility Status: Shortlisted for Final Round
