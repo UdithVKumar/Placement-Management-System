@@ -1,3 +1,7 @@
 Company ID: C201
 Company Name: Gray Matter Technologies
 Role: Chemical Research Analyst
+
+Package: 10 LPA
+Location: Bengaluru
+Bond: None
