@@ -1,2 +1,3 @@
 
 Application Workflow: Draft -> Submitted -> Shortlisted
+Max Active Applications: 5
