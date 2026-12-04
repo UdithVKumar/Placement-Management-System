@@ -4,3 +4,4 @@ CGPA: 9.2
 Eligibility Status: Shortlisted for Final Round
 
 Profile Validation: Verified academic records.
+Department: Computer Science
