@@ -1,3 +1,1 @@
-# Placement Management System
-
-Git workflow lab repository for student placement tracking.
+# College Placement Management System - Company Portal
