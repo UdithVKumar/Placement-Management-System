@@ -2,5 +2,3 @@ Drive Date: 2026-11-15
 Rounds: OA, Technical, HR
 
 Fix: Corrected missing resume URL validation on application form.
-
-Incorrect Rule: Reject all students with backlogs automatically.
