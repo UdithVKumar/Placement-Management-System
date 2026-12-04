@@ -1,0 +1,4 @@
+Placement ID: P301
+Student ID: S101
+Company ID: C201
+Status: Applied
