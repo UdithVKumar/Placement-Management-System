@@ -1,0 +1,1 @@
+Notifications: Email and portal alerts for shortlisted candidates.
