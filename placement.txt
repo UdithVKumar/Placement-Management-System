@@ -4,3 +4,5 @@ Company ID: C201
 Status: Applied
 
 Rule: CGPA >= 7.0 required.
+
+Status Tracking: Track interview rounds per student.
